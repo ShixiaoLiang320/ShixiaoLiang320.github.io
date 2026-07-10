@@ -138,6 +138,48 @@ a:after {
 	padding-bottom: 50px;
 }
 
+.project-grid {
+	margin-top: 28px;
+}
+
+.project-card {
+	margin-bottom: 28px;
+}
+
+.project-link {
+	display: block;
+	max-width: 260px;
+	margin: 0 auto;
+	padding: 14px 14px 18px;
+	border: 1px solid #e3e8e6;
+	border-radius: 8px;
+	background: #ffffff;
+	box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+	color: #222222;
+}
+
+.project-link:hover,
+.project-link:focus {
+	color: #1abc9c;
+	box-shadow: 0 8px 22px rgba(0, 0, 0, 0.14);
+	transform: translateY(-2px);
+}
+
+.project-link img {
+	width: 150px;
+	height: 110px;
+	margin: 0 auto 14px;
+	object-fit: cover;
+	border-radius: 6px;
+}
+
+.project-link span {
+	display: block;
+	font-size: 24px;
+	font-weight: 700;
+	line-height: 1.25;
+}
+
 
 /* +++++ WRAP SECTIONS +++++ */
 
