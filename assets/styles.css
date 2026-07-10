@@ -196,35 +196,26 @@ a:focus {
 
 .research-visual {
   width: 100%;
-  min-height: 190px;
+  margin: 0;
   border-radius: 8px;
-  background:
-    radial-gradient(circle at 18% 24%, rgba(165, 28, 48, 0.16), transparent 24%),
-    radial-gradient(circle at 72% 30%, rgba(23, 94, 138, 0.16), transparent 22%),
-    radial-gradient(circle at 58% 78%, rgba(47, 125, 98, 0.16), transparent 26%),
-    linear-gradient(150deg, #ffffff, #edf2f7);
+}
+
+.research-visual img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 592 / 573;
+  object-fit: cover;
   border: 1px solid #dce3ea;
-  position: relative;
-  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: var(--shadow);
 }
 
-.research-visual::before,
-.research-visual::after {
-  content: "";
-  position: absolute;
-  inset: 32px 28px;
-  border: 2px solid rgba(23, 94, 138, 0.35);
-  border-left-color: transparent;
-  border-bottom-color: rgba(165, 28, 48, 0.32);
-  border-radius: 48% 52% 45% 55%;
-  transform: rotate(-10deg);
-}
-
-.research-visual::after {
-  inset: 58px 44px 42px 70px;
-  border-color: rgba(47, 125, 98, 0.35);
-  border-right-color: transparent;
-  transform: rotate(18deg);
+.research-visual figcaption {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.35;
+  text-align: center;
 }
 
 .chips {
