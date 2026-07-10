@@ -287,6 +287,12 @@ a:focus {
   color: var(--muted);
 }
 
+.pub-note {
+  margin: 6px 0 0;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
