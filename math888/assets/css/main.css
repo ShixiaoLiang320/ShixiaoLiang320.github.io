@@ -124,17 +124,17 @@ a:after {
 
 .navbar-note {
 	position: absolute;
-	top: 118px;
+	top: 86px;
 	left: 50%;
 	width: min(520px, 42vw);
-	padding: 18px 22px;
+	padding: 14px 18px;
 	border: 1px solid rgba(26, 52, 58, 0.22);
 	border-radius: 8px;
 	background: #fff0a8;
 	color: #18323a;
-	font-size: 17px;
+	font-size: 15px;
 	font-weight: 700;
-	line-height: 1.45;
+	line-height: 1.42;
 	text-align: center;
 	text-transform: none;
 	transform: translateX(-50%);
