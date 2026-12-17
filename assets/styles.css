@@ -19,6 +19,7 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 84px;
 }
 
 body {
@@ -285,6 +286,14 @@ a:focus {
   margin: 5px 0;
 }
 
+.pub-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px 20px;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
 .pub-list {
   list-style: none;
   padding: 0;
@@ -514,6 +523,10 @@ a:focus {
 }
 
 @media (max-width: 860px) {
+  html {
+    scroll-padding-top: 150px;
+  }
+
   .nav {
     align-items: flex-start;
     flex-direction: column;
