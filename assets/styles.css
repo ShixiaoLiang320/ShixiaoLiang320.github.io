@@ -383,8 +383,6 @@ a:focus {
 }
 
 #research .item {
-  display: flex;
-  flex-direction: column;
   padding: 20px;
   border-color: #e6e9ed;
   border-radius: 4px;
@@ -401,28 +399,6 @@ a:focus {
 
 #research .item p {
   color: #495662;
-}
-
-.research-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: auto;
-  padding-top: 20px;
-}
-
-.research-links a {
-  padding: 4px 9px;
-  background: #f4f1ec;
-  color: #24375a;
-  font-size: 13px;
-  font-weight: 600;
-}
-
-.research-links a:hover,
-.research-links a:focus-visible {
-  background: #ebe4dc;
-  color: var(--link-dark);
 }
 
 .timeline {
