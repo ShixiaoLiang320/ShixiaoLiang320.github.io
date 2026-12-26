@@ -382,6 +382,49 @@ a:focus {
   color: var(--muted);
 }
 
+#research .item {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  border-color: #e6e9ed;
+  border-radius: 4px;
+  box-shadow: 0 4px 16px rgba(31, 41, 51, 0.06);
+}
+
+#research .item h3 {
+  max-width: 16em;
+  margin-bottom: 12px;
+  color: #192338;
+  font-size: 20px;
+  text-wrap: balance;
+}
+
+#research .item p {
+  color: #495662;
+}
+
+.research-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 20px;
+}
+
+.research-links a {
+  padding: 4px 9px;
+  background: #f4f1ec;
+  color: #24375a;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.research-links a:hover,
+.research-links a:focus-visible {
+  background: #ebe4dc;
+  color: var(--link-dark);
+}
+
 .timeline {
   list-style: none;
   padding: 0;
