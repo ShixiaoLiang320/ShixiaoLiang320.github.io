@@ -441,7 +441,7 @@ a:focus {
   text-wrap: pretty;
 }
 
-.project-list p {
+.project-list article p {
   margin: 10px 0 0;
 }
 
