@@ -425,6 +425,11 @@ a:focus {
   --project-tint: #eff7f3;
 }
 
+.project-list #work-zone {
+  --project-accent: #805019;
+  --project-tint: #fdf5e7;
+}
+
 .project-list article + article {
   margin-top: 28px;
 }
