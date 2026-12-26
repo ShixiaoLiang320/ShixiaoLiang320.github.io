@@ -238,6 +238,23 @@ a:focus {
   font-size: 14px;
 }
 
+.visitor-map {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.visitor-map img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.visitor-map figcaption {
+  margin-top: 10px;
+  color: var(--muted);
+  font-size: 14px;
+}
+
 .news-list,
 .plain-list {
   padding-left: 21px;
