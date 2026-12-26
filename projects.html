@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects | Shixiao Liang</title>
+    <meta name="description" content="Shixiao Liang’s research projects in traffic safety, vehicle telematics, and automated driving, with interactive demos and related publications.">
+    <link rel="stylesheet" href="assets/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="nav" aria-label="Primary navigation">
+        <a class="brand" href="index.html">Shixiao Liang's homepage</a>
+        <div class="nav-links">
+          <a href="index.html">About</a>
+          <a href="index.html#research">Research</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+          <a href="publications.html">Publication</a>
+          <a href="teaching-service.html">Teaching &amp; Service</a>
+          <a href="cv.html">Curriculum Vitae</a>
+          <a href="math888/index.html">Math 888</a>
+        </div>
+      </nav>
+    </header>
+
+    <div class="shell">
+      <aside class="sidebar">
+        <section class="profile" aria-label="Profile">
+          <img class="profile-image" src="assets/profile.png" alt="Shixiao Liang headshot">
+          <div>
+            <h1>Shixiao Liang</h1>
+            <p class="role">Ph.D. Candidate at UW-Madison</p>
+          </div>
+          <ul class="contact-list">
+            <li><span class="icon">LOC</span><span>Madison, WI, US</span></li>
+            <li><span class="icon">@</span><a href="mailto:sliang85@wisc.edu">sliang85@wisc.edu</a></li>
+            <li><span class="icon">IN</span><a href="https://www.linkedin.com/in/shixiao-liang-2b2b2b265">LinkedIn</a></li>
+            <li><span class="icon">GS</span><a href="https://scholar.google.com/citations?user=RTcqlIQAAAAJ&amp;hl=en">Google Scholar</a></li>
+            <li><span class="icon">GH</span><a href="https://github.com/ShixiaoLiang320">github.com/ShixiaoLiang320</a></li>
+          </ul>
+        </section>
+      </aside>
+
+      <main class="main">
+        <section class="section project-list" aria-labelledby="project-title">
+          <h2 class="section-title" id="project-title">Research Projects</h2>
+
+          <article id="wisdot">
+            <h3>Pilot Use of Telematics for Traffic Safety Analysis</h3>
+            <p class="project-meta">
+              <strong>Wisconsin Department of Transportation (WisDOT)</strong>
+              <span>Sep 2025 – Sep 2026</span>
+            </p>
+            <p>How can vehicle data help identify high-risk locations and evaluate road improvements? My work involved building a statewide telematics database, cleaning the data with SQL, and matching crash records to vehicle trajectories.</p>
+            <p class="project-resources"><a href="https://www.wisconsindot.gov/documents2/research/0092-25-24-final-report.pdf">WisDOT final report (PDF)</a></p>
+            <div class="project-demos">
+              <h4>Interactive demos</h4>
+              <ul>
+                <li><a href="https://telematics-madison-preview.vercel.app/">Risk Mitigation Hotspot Tool</a> maps where hard braking and rapid acceleration occur.</li>
+                <li><a href="https://telematics-madison-preview.vercel.app/assessment.html">Safety and Cost Mitigation Assessment Tool</a> compares risk factors before and after a road improvement.</li>
+              </ul>
+              <p>Choose a site from <strong>Load Demo</strong>, then select <strong>Apply</strong> to see the results.</p>
+            </div>
+          </article>
+
+          <article id="ccat">
+            <h3>Evaluation of Vehicle Telematics and Infrastructure-Based Connected Vehicle Data for Real-Time Safety and Mobility Application</h3>
+            <p class="project-meta">
+              <strong>Center for Connected and Automated Transportation (CCAT)</strong>
+              <span>Jun 2025 – Jun 2026</span>
+            </p>
+            <p>The project examined whether crashes could be detected in real time when only a small share of vehicles report their movements. My work included designing the detection system, processing vehicle data by lane, and developing crash detection algorithms.</p>
+            <p class="project-resources">
+              <a href="publications.html#lane-level">Lane-level traffic analysis</a>
+              <a href="publications.html#crash-detection">Crash detection platform</a>
+            </p>
+          </article>
+
+          <article id="nsf">
+            <h3>Turning “Tragedy of the Commons” into “Emergent Cooperative Behavior” for Automated Vehicles at Intersections with Meta-Learning</h3>
+            <p class="project-meta">
+              <strong>National Science Foundation (NSF)</strong>
+              <span>Jan 2024 – Dec 2026</span>
+            </p>
+            <p>This project explores how automated vehicles can learn to coordinate at intersections. My contribution focused on developing physics-enhanced residual learning (PERL) models, analyzing their theoretical properties, and applying them to vehicle trajectory prediction.</p>
+            <p class="project-resources">
+              <a href="https://www.nsf.gov/awardsearch/show-award/?AWD_ID=2343167">NSF award 2343167</a>
+              <a href="publications.html#perl">Theory of residual learning</a>
+            </p>
+          </article>
+        </section>
+      </main>
+    </div>
+
+    <footer class="footer">
+      Copyright 2026 Shixiao Liang. Academic personal website inspired by AcademicPages and Minimal Mistakes.
+    </footer>
+  </body>
+</html>

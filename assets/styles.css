@@ -401,6 +401,73 @@ a:focus {
   color: #495662;
 }
 
+#projects {
+  margin: 12px 0 0;
+}
+
+.project-list article {
+  padding: 10px 0 26px;
+}
+
+.project-list article + article {
+  border-top: 1px solid var(--line);
+  padding-top: 26px;
+}
+
+.project-list h3 {
+  margin: 0 0 10px;
+  font-size: 20px;
+  line-height: 1.35;
+  text-wrap: pretty;
+}
+
+.project-list p {
+  margin: 10px 0 0;
+}
+
+.project-meta,
+.project-resources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 20px;
+  font-size: 15px;
+}
+
+.project-meta {
+  justify-content: space-between;
+  color: var(--muted);
+}
+
+.project-meta span {
+  white-space: nowrap;
+}
+
+.project-demos {
+  margin-top: 18px;
+  padding: 14px 18px;
+  border-left: 3px solid var(--link);
+  background: var(--paper);
+}
+
+.project-demos h4 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.project-demos ul {
+  padding-left: 20px;
+  margin: 6px 0;
+}
+
+.project-demos li + li {
+  margin-top: 6px;
+}
+
+.project-demos p {
+  font-size: 14px;
+  color: var(--muted);
+}
+
 .timeline {
   list-style: none;
   padding: 0;
